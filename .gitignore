@@ -1,0 +1,47 @@
+# Python compiled
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+
+# Environment variables (API keys, tokens, credenciales)
+.env
+
+# Firebase credentials
+firebase-key.json
+FirebaseAdmin.json
+
+# Modelo IA - archivos binarios grandes (~50MB+ cada uno)
+*.bin
+*.pt
+*.pth
+*.h5
+*.hdf5
+
+# Modelo IA - checkpoints y cache
+model/.cache/
+model/runs/
+model/all_results.json
+model/eval_results.json
+model/train_results.json
+model/trainer_state.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Base de datos local
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log

@@ -1,0 +1,49 @@
+# ======================================================================
+# AgroScanIA Backend - Dependencias
+# Compatible con Python 3.9+
+# ======================================================================
+
+# Framework web y API REST
+flask>=2.0.0
+flask-cors>=3.0.0
+python-dotenv>=1.0.0
+
+# Procesamiento de imagenes
+numpy>=1.21.0
+pillow>=9.0.0
+opencv-python>=4.5.0
+
+# Base de datos MongoDB
+pymongo>=4.0.0
+
+# Cliente HTTP (API de clima)
+requests>=2.28.0
+
+# Tunel ngrok para exponer backend local
+pyngrok>=5.1.0
+
+# Carga de datasets y modelos (Hugging Face)
+datasets>=3.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# ======================================================================
+# Modelo de IA (PyTorch)
+# Compatible con Python 3.9 - 3.14
+# ======================================================================
+torch>=2.0.0
+torchvision>=0.15.0
+
+# ======================================================================
+# Dependencias Opcionales
+# Descomentar solo si se necesitan
+# ======================================================================
+
+# Autenticacion Firebase
+firebase-admin>=6.0.0
+
+# Rate Limiting
+# flask-limiter>=2.0.0
+
+# Seguridad HTTP
+# flask-talisman>=1.0.0
